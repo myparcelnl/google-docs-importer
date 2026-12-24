@@ -59,9 +59,6 @@ code stops working.
 
 ## Pull requests
 
-- This repository is a GitHub fork. Open each pull request in
-  `myparcelnl/google-docs-importer`, not in the parent repository: pass
-  `--repo myparcelnl/google-docs-importer` to `gh pr create`.
 - Before you write code, search for related issues and for open pull requests that change
   the same code, fully or partly. Link each one in the pull request. Two pull requests for
   the same code cannot both be merged.
@@ -79,7 +76,7 @@ code stops working.
   its issue. A reviewer cannot approve a change that the issue does not ask for.
 - Put pull requests that build on each other in a GitHub stack with
   [`gh stack`](https://gh.io/stacks), so that the reviewer sees the order. A stack does not
-  work from your own fork: there, name the other pull request in a `Depends on <url>` line.
+  work from a fork: there, name the other pull request in a `Depends on <url>` line.
 
 ## AI disclaimer
 
